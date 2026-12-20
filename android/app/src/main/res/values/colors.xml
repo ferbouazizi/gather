@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GATHER palette: white pages, one strong blue, cool greys. Red only means "late", "urgent" or "refused". -->
+    <color name="white">#FFFFFF</color>
+    <color name="ink">#171A26</color>
+    <color name="muted">#646B80</color>
+    <color name="line">#E4E7EF</color>
+    <color name="mist">#F5F6FA</color>
+    <color name="blue">#3457F4</color>
+    <color name="blue_soft">#EAEEFF</color>
+    <!-- Tones of the organization signs -->
+    <color name="blue_deep">#22337F</color>
+    <color name="blue_sky">#0B6FB8</color>
+    <color name="blue_violet">#5A46D6</color>
+    <color name="blue_light">#A9B8FA</color>
+    <color name="red">#E5383B</color>
+    <color name="red_text">#C3272B</color>
+    <color name="red_soft">#FDECEC</color>
+    <!-- Lines drawn on top of the blue -->
+    <color name="trace">#4DFFFFFF</color>
+</resources>

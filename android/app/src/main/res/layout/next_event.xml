@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blue card with the live countdown of the next event -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/card_blue" android:orientation="vertical" android:paddingStart="18dp" android:paddingTop="16dp" android:paddingEnd="18dp" android:paddingBottom="16dp" android:visibility="gone">
+    <TextView android:id="@+id/next_org" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:textColor="@color/blue_soft" />
+    <TextView android:id="@+id/next_title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Title" android:layout_marginTop="2dp" android:textColor="@color/white" android:textSize="21sp" />
+    <TextView android:id="@+id/next_when" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:layout_marginTop="2dp" android:textColor="@color/blue_soft" />
+    <TextView android:id="@+id/next_countdown" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Heading" android:layout_marginTop="12dp" android:textColor="@color/white" />
+</LinearLayout>

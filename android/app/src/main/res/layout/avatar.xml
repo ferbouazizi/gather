@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Picture of a person, or their initials -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/avatar" android:layout_width="56dp" android:layout_height="56dp" android:importantForAccessibility="noHideDescendants">
+    <TextView android:id="@+id/monogram" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/Text.Heading" android:background="@drawable/monogram" android:gravity="center" android:textColor="@color/blue" />
+    <com.google.android.material.imageview.ShapeableImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:visibility="gone" app:shapeAppearanceOverlay="@style/Avatar" />
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One moment on the timeline: year, rail with a dot, and the story -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+    <LinearLayout android:layout_width="52dp" android:layout_height="match_parent" android:orientation="vertical" android:paddingTop="14dp">
+        <TextView android:id="@+id/year" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Heading" android:textColor="@color/blue" />
+        <TextView android:id="@+id/day" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Meta" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="20dp" android:layout_height="match_parent">
+        <View android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center_horizontal" android:background="@color/blue_soft" />
+        <View android:id="@+id/dot" android:layout_width="12dp" android:layout_height="12dp" android:layout_gravity="center_horizontal" android:layout_marginTop="20dp" android:background="@drawable/dot" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical" android:paddingTop="14dp" android:paddingBottom="14dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <TextView android:id="@+id/category" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/Text.Meta" />
+            <ImageView android:id="@+id/pending" android:layout_width="18dp" android:layout_height="18dp" android:contentDescription="@string/waiting_sync" android:src="@drawable/ic_sync" android:visibility="gone" />
+        </LinearLayout>
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Item" android:layout_marginTop="1dp" />
+        <TextView android:id="@+id/body" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:layout_marginTop="3dp" android:ellipsize="end" android:maxLines="3" />
+        <TextView android:id="@+id/result" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:layout_marginTop="4dp" android:textColor="@color/blue" />
+        <com.google.android.material.imageview.ShapeableImageView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="140dp" android:layout_marginTop="10dp" android:contentDescription="@string/picture" android:scaleType="centerCrop" android:visibility="gone" app:shapeAppearanceOverlay="@style/Corner10" />
+    </LinearLayout>
+</LinearLayout>

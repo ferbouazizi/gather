@@ -1,0 +1,48 @@
+plugins { id 'com.android.application' }
+
+// The private key that signs the release APK is never shared. Without it, everything still builds: the release is just not signed.
+def keyFile = rootProject.file('keystore/keystore.properties')
+def key = new Properties()
+if (keyFile.exists()) keyFile.withInputStream { key.load(it) }
+
+android {
+    namespace = 'com.gather.app'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'com.gather.app'
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = '1.0'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    if (keyFile.exists()) {
+        signingConfigs {
+            release {
+                storeFile = rootProject.file(key.storeFile)
+                storePassword = key.password
+                keyAlias = key.keyAlias
+                keyPassword = key.password
+            }
+        }
+        buildTypes { release { signingConfig = signingConfigs.release } }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    // Needed by the unit tests: Android's own classes answer "default value" instead of crashing.
+    testOptions { unitTests.returnDefaultValues = true }
+}
+
+dependencies {
+    // Only Google's basic interface libraries. Network, database and JSON use the Android SDK, as in the course.
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'com.google.android.material:material:1.14.0'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250517'
+    androidTestImplementation 'androidx.test.ext:junit:1.3.0'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.7.0'
+}

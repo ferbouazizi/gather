@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One element of a list: the panel, with the touch effect -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/blue_soft"><item android:drawable="@drawable/card" /></ripple>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="180dp" android:layout_marginTop="16dp" android:contentDescription="@string/picture" android:scaleType="centerCrop" android:visibility="gone" app:shapeAppearanceOverlay="@style/Corner10" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/gallery" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Button.Link" android:text="@string/choose_picture" app:icon="@drawable/ic_image" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/camera" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Button.Link" android:text="@string/take_photo" app:icon="@drawable/ic_camera" />
+    </LinearLayout>
+</LinearLayout>

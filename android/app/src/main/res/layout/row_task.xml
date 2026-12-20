@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/row_card" android:gravity="center_vertical" android:minHeight="64dp" android:paddingStart="4dp" android:paddingTop="6dp" android:paddingEnd="14dp" android:paddingBottom="6dp">
+    <CheckBox android:id="@+id/done" android:layout_width="48dp" android:layout_height="48dp" android:contentDescription="@string/mark_done" android:focusable="false" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Item" />
+        <TextView android:id="@+id/detail" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:layout_marginTop="1dp" />
+    </LinearLayout>
+    <TextView android:id="@+id/tag" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Tag" android:layout_marginStart="10dp" />
+    <ImageView android:id="@+id/pending" android:layout_width="18dp" android:layout_height="18dp" android:layout_marginStart="8dp" android:contentDescription="@string/waiting_sync" android:src="@drawable/ic_sync" android:visibility="gone" />
+</LinearLayout>

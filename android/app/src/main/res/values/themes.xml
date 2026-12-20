@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Gather" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/blue_soft</item>
+        <item name="colorOnPrimaryContainer">@color/blue</item>
+        <item name="colorSecondary">@color/blue</item>
+        <item name="colorSecondaryContainer">@color/blue_soft</item>
+        <item name="colorOnSecondaryContainer">@color/blue</item>
+        <item name="colorTertiary">@color/red</item>
+        <item name="colorError">@color/red_text</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/muted</item>
+        <item name="colorSurfaceContainer">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/white</item>
+        <item name="colorSurfaceContainerHigh">@color/white</item>
+        <item name="colorSurfaceContainerHighest">@color/mist</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorOutline">@color/muted</item>
+        <item name="colorOutlineVariant">@color/line</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="materialButtonStyle">@style/Button.Primary</item>
+        <item name="textInputStyle">@style/Field</item>
+        <item name="chipStyle">@style/FilterChip</item>
+        <item name="toolbarStyle">@style/Bar</item>
+        <item name="materialAlertDialogTheme">@style/Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/Sheet</item>
+    </style>
+
+    <!-- Text: one family (Urbanist). The size and the weight say how important something is. -->
+    <style name="Text" parent="">
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <!-- Welcome and login only -->
+    <style name="Text.Display"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="android:textSize">30sp</item><item name="android:lineSpacingMultiplier">1.02</item></style>
+    <!-- Title of a page -->
+    <style name="Text.Title"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="android:textSize">24sp</item></style>
+    <!-- Title of a section -->
+    <style name="Text.Heading"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="android:textSize">18sp</item></style>
+    <!-- Title of a card or of a row -->
+    <style name="Text.Item"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="android:textSize">16sp</item></style>
+    <style name="Text.Body"><item name="android:lineSpacingMultiplier">1.25</item></style>
+    <!-- Secondary information -->
+    <style name="Text.Meta"><item name="android:textColor">@color/muted</item><item name="android:textSize">14sp</item></style>
+    <style name="Text.Note"><item name="android:textColor">@color/muted</item><item name="android:textSize">15sp</item><item name="android:lineSpacingMultiplier">1.2</item></style>
+    <style name="Text.Number"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="android:textSize">26sp</item><item name="android:textColor">@color/blue</item></style>
+    <!-- Small label with a soft background: role, status -->
+    <style name="Text.Tag">
+        <item name="android:fontFamily">@font/urbanist_semibold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/blue</item>
+        <item name="android:background">@drawable/tag</item>
+        <item name="android:paddingStart">8dp</item><item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">3dp</item><item name="android:paddingBottom">3dp</item>
+    </style>
+
+    <style name="Button.Primary" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/Corner10</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/urbanist_semibold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="iconGravity">textStart</item>
+        <item name="shapeAppearance">@style/Corner10</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="strokeColor">@color/line</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/urbanist_semibold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/blue</item>
+        <item name="iconTint">@color/blue</item>
+    </style>
+    <style name="Button.Link" parent="Widget.Material3.Button.TextButton">
+        <item name="iconGravity">textStart</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/urbanist_semibold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <!-- One choice among three (status of a task) -->
+    <style name="Button.Status" parent="Button.Outline">
+        <item name="backgroundTint">@color/status_background</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="strokeColor">@color/chip_border</item>
+    </style>
+    <style name="Corner10" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">10dp</item></style>
+    <!-- People: a circle with one straight corner. Organizations: a rounded square (drawable/org_mark). -->
+    <style name="Avatar" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">50%</item><item name="cornerSizeTopRight">2dp</item></style>
+
+    <style name="Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/white</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeColor">@color/field_border</item>
+        <item name="boxCornerRadiusTopStart">10dp</item><item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item><item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+    <style name="Field.Menu" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">@color/white</item>
+        <item name="boxStrokeColor">@color/field_border</item>
+        <item name="boxCornerRadiusTopStart">10dp</item><item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item><item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+    <style name="FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_background</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeColor">@color/chip_border</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">8dp</item>
+        <item name="shapeAppearance">@style/Corner8</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:textAppearance">@style/ChipText</item>
+    </style>
+    <style name="Corner8" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">8dp</item></style>
+    <style name="ChipText" parent="TextAppearance.Material3.LabelLarge"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="fontFamily">@font/urbanist_semibold</item></style>
+    <style name="TabText" parent="TextAppearance.Material3.LabelMedium"><item name="android:fontFamily">@font/urbanist_semibold</item><item name="fontFamily">@font/urbanist_semibold</item><item name="android:textSize">12sp</item></style>
+    <style name="Bar" parent="Widget.Material3.Toolbar">
+        <item name="navigationIconTint">@color/blue</item>
+        <item name="titleCentered">true</item>
+        <item name="subtitleCentered">true</item>
+        <item name="titleTextAppearance">@style/BarTitle</item>
+        <item name="subtitleTextAppearance">@style/BarSubtitle</item>
+    </style>
+    <style name="BarTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/urbanist_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+    <style name="BarSubtitle" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/muted</item>
+    </style>
+    <style name="Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurfaceContainerHigh">@color/white</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/DialogTitle</item>
+        <item name="dialogCornerRadius">16dp</item>
+    </style>
+    <style name="DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text"><item name="android:textAppearance">@style/BarTitle</item></style>
+    <style name="Sheet" parent="ThemeOverlay.Material3.BottomSheetDialog"><item name="colorSurfaceContainerLow">@color/white</item></style>
+    <style name="Progress" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:progressDrawable">@drawable/progress</item>
+        <item name="android:minHeight">6dp</item>
+        <item name="android:maxHeight">6dp</item>
+        <item name="android:max">100</item>
+    </style>
+    <!-- A white panel with a thin border: the only container of the app. Rows inside are separated by thin lines. -->
+    <style name="Card" parent="">
+        <item name="android:background">@drawable/card</item>
+        <item name="android:paddingStart">16dp</item><item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">16dp</item><item name="android:paddingBottom">16dp</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+    <style name="Panel" parent="Card">
+        <item name="android:paddingTop">4dp</item><item name="android:paddingBottom">4dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+    <style name="Divider" parent=""><item name="android:background">@color/line</item></style>
+</resources>

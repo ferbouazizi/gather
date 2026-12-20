@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:minHeight="54dp">
+    <ImageView android:id="@+id/icon" android:layout_width="24dp" android:layout_height="24dp" android:importantForAccessibility="no" app:tint="@color/blue" />
+    <TextView android:id="@+id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_marginEnd="14dp" style="@style/Text.Item" />
+    <TextView android:id="@+id/count" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/Text.Meta" android:gravity="end" android:textSize="15sp" />
+    <ImageView android:id="@+id/chevron" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginStart="6dp" android:importantForAccessibility="no" android:src="@drawable/ic_chevron" app:tint="@color/blue" />
+</LinearLayout>

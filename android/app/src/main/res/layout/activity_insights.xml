@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/bar" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="32dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Title" android:accessibilityHeading="true" android:text="@string/insights" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:layout_marginTop="4dp" android:text="@string/insights_note" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/Card">
+                <TextView android:id="@+id/members" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Number" /><TextView android:id="@+id/members_label" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Meta" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="12dp" android:layout_weight="1" style="@style/Card">
+                <TextView android:id="@+id/events" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Number" /><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Meta" android:text="@string/events_held" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/h1" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Heading" android:layout_marginTop="24dp" android:accessibilityHeading="true" android:text="@string/overall_attendance" />
+        <include android:id="@+id/rate" layout="@layout/row_bar" />
+        <LinearLayout android:id="@+id/attendance" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Panel" />
+        <TextView android:id="@+id/h2" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Heading" android:layout_marginTop="24dp" android:accessibilityHeading="true" android:text="@string/task_completion" />
+        <include android:id="@+id/tasks" layout="@layout/row_bar" />
+        <LinearLayout android:id="@+id/committees" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Panel" />
+        <TextView android:id="@+id/h3" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Heading" android:layout_marginTop="24dp" android:accessibilityHeading="true" android:text="@string/contributors" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Meta" android:text="@string/contributors_note" />
+        <LinearLayout android:id="@+id/contributors" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Panel" />
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>

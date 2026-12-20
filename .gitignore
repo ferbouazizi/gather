@@ -1,0 +1,13 @@
+/logs/
+/backend/config.local.php
+/backend/storage/images/*
+/backend/storage/test-images/
+/android/.gradle/
+/android/.kotlin/
+/android/.idea/
+/android/build/
+/android/app/build/
+/android/local.properties
+*.apk
+/database/backups/
+/android/keystore/
